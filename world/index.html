@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5efe3" />
+  <meta name="description" content="一只被 AI 画歪、却笑遍上百所高校的奶蛙。十几种玩法，一个只属于你的奶蛙宇宙。" />
+  <title>奶蛙宇宙 · NAIWA WORLD</title>
+  <link rel="icon" href="assets/sp-front-base.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div id="wallpaper" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <a class="brand" href="#/" aria-label="奶蛙宇宙首页">
+      <img src="assets/sp-front-base.webp" alt="" />
+      <span><b>奶蛙宇宙</b><i>NAIWA WORLD</i></span>
+    </a>
+    <nav class="toplinks">
+      <a href="#dossier">档案</a>
+      <a href="#play">玩法</a>
+      <a href="#today">今日</a>
+      <a href="#hall">成就馆</a>
+    </nav>
+    <div class="top-actions">
+      <span class="coin-chip" title="奶豆"><span class="bean"></span><b data-coins>0</b></span>
+      <button class="icon-btn" data-mute aria-label="声音"></button>
+      <button class="icon-btn avatar" id="profileBtn" aria-label="我的昵称"><img src="assets/sp-turn-7.webp" alt="" /></button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="nw-kicker" id="heroDate">NAIWA WORLD</p>
+        <h1 class="hero-title"><span id="heroGreeting">你好</span><br /><em id="heroName">欢迎来到奶蛙宇宙</em></h1>
+        <p class="hero-sub">一只被 AI 画歪、却笑遍上百所高校的奶蛙。<br />没有剧情，没有台词 —— 点它一下，它就会笑到停不下来。</p>
+        <div class="hero-cta">
+          <a class="nw-btn" href="#play">开始玩</a>
+          <button class="nw-btn ghost" id="heroNameBtn">设置我的昵称</button>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>奶豆</dt><dd data-coins>0</dd></div>
+          <div><dt>齁齁齁</dt><dd id="statPokes">0</dd></div>
+          <div><dt>勋章</dt><dd id="statAch">0</dd></div>
+          <div><dt>奶家人</dt><dd id="statDays">第 1 天</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-stage" id="turntable" aria-label="拖动旋转奶蛙，点一下让它狂笑">
+        <div class="halo"></div>
+        <div class="orbit"><span id="angleReadout">000°</span></div>
+        <div class="plinth"><div class="plinth-top"></div></div>
+        <div class="tt-frog" id="ttFrogSlot"></div>
+        <div class="bubble" id="heroBubble">嗨～</div>
+        <p class="tt-hint">拖动旋转 · 点一下，它会笑</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+    <!-- Chapter 01 · Dossier -->
+    <section class="section" id="dossier">
+      <header class="section-head">
+        <p class="nw-kicker">Chapter 01 · Dossier</p>
+        <h2 class="nw-title">奶蛙档案</h2>
+        <p class="section-sub">为什么只看一眼，就知道是奶蛙？</p>
+      </header>
+
+      <div class="dossier">
+        <figure class="specimen reveal">
+          <div class="specimen-frog" id="specimenFrog"></div>
+          <span class="callout c-eye"><i></i><b>凸起圆眼</b>眼白泛绿，瞳孔只有一个小黑点</span>
+          <span class="callout c-body"><i></i><b>一体成型</b>没有脖子，一口气圆下来</span>
+          <span class="callout c-arm"><i></i><b>抱手手</b>深橄榄色的手，得意款招牌</span>
+          <span class="callout c-belly"><i></i><b>奶油大肚皮</b>梨形身材的灵魂</span>
+          <figcaption>标本 No. 0001 · 奶蛙（得意款）</figcaption>
+        </figure>
+
+        <div class="file-card reveal">
+          <div class="file-stamp">绝密<br /><small>HOHOHO</small></div>
+          <dl class="file-rows">
+            <div><dt>学名</dt><dd>奶蛙 · <i>Naiwa</i></dd></div>
+            <div><dt>出身</dt><dd>网友用 AI 重做「大笑奶龙」时跑偏的蛙形变体</dd></div>
+            <div><dt>户籍</dt><dd>黄色抽象宇宙 · 奶式家族</dd></div>
+            <div><dt>招牌动作</dt><dd>点一下就狂笑：捧腹、颤抖、笑到脱力</dd></div>
+            <div><dt>口头禅</dt><dd class="hoho-word">齁齁齁</dd></div>
+            <div><dt>粉丝</dt><dd>奶家人</dd></div>
+            <div><dt>出没地</dt><dd>表情包、上百所高校的立牌、世界名画</dd></div>
+          </dl>
+          <div class="swatches">
+            <span style="--c:#F8D060"><b>奶油黄</b>#F8D060</span>
+            <span style="--c:#efe0c2"><b>奶油肚皮</b>#EFE0C2</span>
+            <span style="--c:#7cc98a"><b>泛绿眼白</b>#7CC98A</span>
+            <span style="--c:#5b4e33"><b>橄榄褐手</b>#5B4E33</span>
+          </div>
+        </div>
+      </div>
+
+      <ol class="timeline reveal">
+        <li><b>2020</b><span>奶龙动画上线 —— 奶蛙的“母体”。</span></li>
+        <li><b>2024 · 秋</b><span>有人让 AI 生成奶龙，结果歪成了一只青蛙。</span></li>
+        <li><b>2025</b><span>配上魔性笑声的「大笑奶龙」刷屏，奶蛙正式成形。</span></li>
+        <li><b>2026</b><span>立牌在上百所高校漂流，名画被奶蛙化，一路笑到海外。</span></li>
+        <li class="now"><b>今天</b><span id="tlNow">你来到了属于你的奶蛙宇宙。</span></li>
+      </ol>
+
+      <div class="moods reveal">
+        <div class="moods-stage"><div id="moodFrog"></div><div class="mood-prop" id="moodProp"></div></div>
+        <div class="moods-copy">
+          <p class="nw-kicker">九种情绪 · 一张脸</p>
+          <h3 class="nw-title">原图一帧不改，<br />情绪全靠演技。</h3>
+          <div class="mood-chips" id="moodChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 02 · Play -->
+    <section class="section" id="play">
+      <header class="section-head">
+        <p class="nw-kicker">Chapter 02 · Play</p>
+        <h2 class="nw-title">玩法馆</h2>
+        <p class="section-sub">每一局都会攒奶豆，奶豆可以在小屋里给奶蛙买零食，也能在别的玩法里买道具。</p>
+      </header>
+      <div class="filters" id="filters" role="tablist"></div>
+      <div class="bento" id="bento"></div>
+    </section>
+
+    <!-- Chapter 03 · Today -->
+    <section class="section" id="today">
+      <header class="section-head">
+        <p class="nw-kicker">Chapter 03 · Today</p>
+        <h2 class="nw-title">今天的奶蛙</h2>
+      </header>
+      <div class="today-grid">
+        <article class="today-card quote">
+          <p class="nw-kicker">奶蛙语录</p>
+          <blockquote id="dailyQuote"></blockquote>
+          <p class="sig">—— 奶蛙 · <span id="dailyDate"></span></p>
+        </article>
+        <article class="today-card records">
+          <p class="nw-kicker">最佳纪录</p>
+          <ul id="recordList"></ul>
+        </article>
+        <article class="today-card spin">
+          <p class="nw-kicker">九面奶蛙</p>
+          <div class="nine" id="nineGrid"></div>
+          <p class="mini">原版 9 帧转台 · 一帧不改</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Chapter 04 · Hall -->
+    <section class="section" id="hall">
+      <header class="section-head">
+        <p class="nw-kicker">Chapter 04 · Hall</p>
+        <h2 class="nw-title">成就馆</h2>
+        <p class="section-sub" id="hallSub"></p>
+      </header>
+      <div class="medals" id="medals"></div>
+    </section>
+
+    <footer class="foot">
+      <img src="assets/sp-back.webp" alt="" />
+      <p><b>奶蛙宇宙</b> · made for <span id="footName">you</span></p>
+      <p class="mini">粉丝自制的非官方作品。奶蛙是网友二创形象，本站与奶龙官方无关。所有数据只保存在这台设备的浏览器里。</p>
+    </footer>
+  </main>
+
+  <!-- game stage -->
+  <section id="stage" aria-hidden="true">
+    <header class="stage-bar">
+      <a class="icon-btn back" href="#/" aria-label="返回"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <div class="stage-title"><b id="stageName"></b><i id="stageEn"></i></div>
+      <div class="top-actions">
+        <span class="coin-chip"><span class="bean"></span><b data-coins>0</b></span>
+        <button class="icon-btn" data-mute aria-label="声音"></button>
+      </div>
+    </header>
+    <div id="stageBody"></div>
+  </section>
+
+  <!-- nickname dialog -->
+  <div id="nameDialog" class="modal" aria-hidden="true">
+    <form class="nw-panel name-panel" id="nameForm">
+      <img src="assets/sp-front-base.webp" alt="" class="name-frog" />
+      <p class="nw-kicker">Hello, 奶家人</p>
+      <h3 class="nw-title">奶蛙该怎么称呼你？</h3>
+      <input id="nameInput" maxlength="16" placeholder="你的昵称" autocomplete="off" />
+      <div class="row">
+        <button type="button" class="nw-btn ghost" id="nameSkip">先不了</button>
+        <button type="submit" class="nw-btn mochi">就这么叫我</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="assets/sprites.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/games/stack.js"></script>
+  <script src="js/games/whack.js"></script>
+  <script src="js/games/jump.js"></script>
+  <script src="js/games/spot.js"></script>
+  <script src="js/games/pet.js"></script>
+  <script src="js/games/fortune.js"></script>
+  <script src="js/games/studio.js"></script>
+  <script src="js/games/factory.js"></script>
+  <script src="js/games/tree.js"></script>
+  <script src="js/games/choir.js"></script>
+  <script src="js/games/zen.js"></script>
+  <script src="js/games/memory.js"></script>
+  <script src="js/games/laugh.js"></script>
+  <script src="js/games/meme.js"></script>
+  <script src="js/games/museum.js"></script>
+  <script src="js/games/standee.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
